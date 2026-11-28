@@ -2,7 +2,6 @@
  "wallpaper": "https://深色壁纸.xxooo.cf/",
  "logo": "http://w.junce.dpdns.org/fm.gif",
  "warningText": "资源来自网络公开分享，仅供个人测试",
- "spider": "http://192.168.101.77:8000/spider.jar;md5;3f9b9cac793a3e9b818131c8a7208800",
  "sites": [
   {
    "key": "ikun",
