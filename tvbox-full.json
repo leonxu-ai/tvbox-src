@@ -1,5 +1,5 @@
 {
- "spider": "http://192.168.101.77:8000/spider.jar;md5;3f9b9cac793a3e9b818131c8a7208800",
+ "spider": "https://cdn.jsdelivr.net/gh/leonxu-ai/tvbox-src@main/spider.jar;md5;3f9b9cac793a3e9b818131c8a7208800",
  "wallpaper": "https://深色壁纸.xxooo.cf/",
  "logo": "http://w.junce.dpdns.org/fm.gif",
  "headers": [
@@ -6437,7 +6437,7 @@
   {
    "group": "本地直播",
    "name": "央视+卫视(实测)",
-   "url": "http://192.168.101.77:8000/live.m3u"
+   "url": "https://cdn.jsdelivr.net/gh/leonxu-ai/tvbox-src@main/live.m3u"
   },
   {
    "name": "Gather「果」",
